@@ -54,6 +54,8 @@ class CommonAppBar extends StatelessWidget implements PreferredSizeWidget {
     this.clipBehavior,
   });
 
+  
+
   // ─── Title ─────────────────────────────────
   /// Simple string title — uses CommonText internally.
   final String? title;

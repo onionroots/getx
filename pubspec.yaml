@@ -2,8 +2,7 @@ name: getx_template
 description: "Production-ready generic Flutter starter template with GetX and Clean Architecture."
 repository: https://github.com/parentroots/getx
 issue_tracker: https://github.com/parentroots/getx/issues
-publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.2
 
 environment:
   sdk: ">=3.9.0 <4.0.0"
@@ -12,31 +11,31 @@ dependencies:
   flutter:
     sdk: flutter
 
-  cached_network_image: ^4.0.0
-  connectivity_plus: ^7.3.1
-  cupertino_icons: ^1.0.9
-  dio: ^5.11.0
-  file_picker: ^12.1.2
-  firebase_core: ^4.14.0
-  firebase_messaging: ^16.6.0
-  flutter_secure_storage: ^11.0.0
-  flutter_svg: ^2.3.0
+  cached_network_image: ^4.1.1
+  connectivity_plus: ^7.3.2
+  cupertino_icons: ^2.0.0
+  dio: ^5.11.1
+  file_picker: ^13.6.3
+  firebase_core: ^5.3.0
+  firebase_messaging: ^17.2.0
+  flutter_secure_storage: ^11.2.0
+  flutter_svg: ^2.6.0
   flutter_screenutil: ^5.9.3
   get: ^4.7.3
-  image_picker: ^1.2.3
+  image_picker: ^1.2.4
   intl: ^0.20.2
   intl_phone_field: ^3.2.0
   country_picker: ^2.0.28
-  logger: ^2.7.0
+  logger: ^2.8.0
   pretty_dio_logger: ^1.4.0
-  permission_handler: ^13.0.1
-  shared_preferences: ^2.5.5
+  permission_handler: ^13.1.1
+  shared_preferences: ^2.5.6
   socket_io_client: ^3.1.6
   shimmer: ^4.0.0
-  url_launcher: ^6.3.2
-  pinput: ^6.0.2
+  url_launcher: ^6.3.3
+  pinput: ^7.0.0
 
-  
+
 
 dev_dependencies:
   flutter_test:
